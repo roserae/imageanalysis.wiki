@@ -59,6 +59,6 @@
 
       print 'Read a new frame: ', success
 
-      cv2.imwrite("frame%d.tif" % count, image)     # save frame as tif file
+      cv2.imwrite("filename%d.tif" % count, image)     # save frame as tif file
 
       count += 1` 
